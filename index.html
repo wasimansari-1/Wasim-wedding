@@ -33,6 +33,7 @@ background:#f8f5ef;
 overflow-x:hidden;
 font-family:'Poppins',sans-serif;
 color:#222;
+touch-action:pan-y;
 }
 
 /* ================================= */
@@ -393,6 +394,91 @@ z-index:3;
 }
 
 /* ================================= */
+/* FAMILY BUTTON SECTION */
+/* ================================= */
+
+.family-section{
+padding:80px 20px;
+background:linear-gradient(180deg,#062013,#0b2b1a);
+position:relative;
+overflow:hidden;
+}
+
+.family-section::before{
+content:'';
+position:absolute;
+inset:0;
+background:
+radial-gradient(circle at top left,rgba(255,255,255,.05),transparent 30%),
+radial-gradient(circle at bottom right,rgba(255,255,255,.04),transparent 30%);
+}
+
+.family-box{
+position:relative;
+z-index:2;
+max-width:360px;
+margin:auto;
+padding:40px 30px;
+border-radius:35px;
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,.08);
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.family-box h2{
+font-size:48px;
+font-family:'Cormorant Garamond',serif;
+color:#fff;
+margin-bottom:15px;
+}
+
+.family-box p{
+color:rgba(255,255,255,.75);
+line-height:1.9;
+font-size:14px;
+margin-bottom:28px;
+}
+
+.family-btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+padding:16px 34px;
+background:linear-gradient(135deg,#d4af37,#f4df91,#c8a74f);
+color:#062013;
+text-decoration:none;
+font-weight:600;
+border-radius:60px;
+font-size:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.25);
+transition:.4s;
+position:relative;
+overflow:hidden;
+}
+
+.family-btn::before{
+content:'';
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:rgba(255,255,255,.3);
+transition:.6s;
+}
+
+.family-btn:hover::before{
+left:100%;
+}
+
+.family-btn:hover{
+transform:translateY(-4px) scale(1.03);
+}
+
+/* ================================= */
 /* SCRATCH */
 /* ================================= */
 
@@ -433,6 +519,7 @@ margin:auto;
 border-radius:12px;
 overflow:hidden;
 box-shadow:0 5px 20px rgba(0,0,0,.1);
+touch-action:none;
 }
 
 .reveal-date{
@@ -456,6 +543,7 @@ z-index:2;
 width:100%;
 height:100%;
 cursor:pointer;
+touch-action:none;
 }
 
 /* ================================= */
@@ -802,65 +890,69 @@ min-width:70px;
 padding:15px 8px;
 }
 
+.family-box h2{
+font-size:42px;
 }
-.kt{
-  display: block;
+
 }
+
 .kt{
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 88px;
-  height: 78px;
-  margin: 0 10px;
-  
-  font-family: "Poppins", cursive;
-  font-size: 22px;
-  font-weight: 600;
-  color: #fff7f7;
-  letter-spacing: 1px;
-  text-shadow: 0 1px 2px rgba(0,0,0,.35);
+display:block;
+}
 
-  background: linear-gradient(
-    145deg,
-    #ff4d5a 0%,
-    #e0001b 45%,
-    #b80016 100%
-  );
+.kt{
+position:relative;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:88px;
+height:78px;
+margin:0 10px;
 
-  /* Heart Shape */
-  clip-path: path("M 44 74 C 15 55 0 38 0 20 C 0 5 12 -2 24 2 C 34 5 40 14 44 19 C 48 14 54 5 64 2 C 76 -2 88 5 88 20 C 88 38 73 55 44 74 Z");
+font-family:"Poppins", cursive;
+font-size:22px;
+font-weight:600;
+color:#fff7f7;
+letter-spacing:1px;
+text-shadow:0 1px 2px rgba(0,0,0,.35);
 
-  /* Realistic Effect */
-  box-shadow:
-    inset 0 3px 8px rgba(255,255,255,.35),
-    inset 0 -8px 12px rgba(0,0,0,.22),
-    0 6px 12px rgba(170,0,20,.28);
+background:linear-gradient(
+145deg,
+#ff4d5a 0%,
+#e0001b 45%,
+#b80016 100%
+);
 
-  animation: heartbeat 2.8s infinite ease-in-out;
+clip-path:path("M 44 74 C 15 55 0 38 0 20 C 0 5 12 -2 24 2 C 34 5 40 14 44 19 C 48 14 54 5 64 2 C 76 -2 88 5 88 20 C 88 38 73 55 44 74 Z");
+
+box-shadow:
+inset 0 3px 8px rgba(255,255,255,.35),
+inset 0 -8px 12px rgba(0,0,0,.22),
+0 6px 12px rgba(170,0,20,.28);
+
+animation:heartbeat 2.8s infinite ease-in-out;
 }
 
 .kt::before{
-  content: "";
-  position: absolute;
-  top: 10px;
-  left: 16px;
-  width: 42px;
-  height: 18px;
-  border-radius: 50%;
-  background: rgba(255,255,255,.28);
-  filter: blur(2px);
-  transform: rotate(-12deg);
+content:"";
+position:absolute;
+top:10px;
+left:16px;
+width:42px;
+height:18px;
+border-radius:50%;
+background:rgba(255,255,255,.28);
+filter:blur(2px);
+transform:rotate(-12deg);
 }
 
 @keyframes heartbeat{
-  0%,100%{
-    transform: scale(1);
-  }
-  50%{
-    transform: scale(1.06);
-  }
+0%,100%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.06);
+}
 }
 
 </style>
@@ -869,9 +961,92 @@ padding:15px 8px;
 
 <body>
 
-<audio id="music" loop>
-<source src="vb.mp3" type="audio/mpeg">
+<!-- ========================================= -->
+<!-- GLOBAL MUSIC PLAYER -->
+<!-- SAB PAGE ME SAME AUDIO CHALEGA -->
+<!-- ========================================= -->
+
+<audio id="globalMusic" loop playsinline>
+<source src="/vb.mp3" type="audio/mpeg">
 </audio>
+
+<script>
+
+/* ========================================= */
+/* GLOBAL MUSIC SYSTEM */
+/* ========================================= */
+
+const music = document.getElementById("globalMusic");
+
+/* VOLUME */
+
+music.volume = 1;
+
+/* CHECK IF MUSIC ALREADY STARTED */
+
+if(localStorage.getItem("wedding_music_playing") === "true"){
+
+music.currentTime = parseFloat(
+localStorage.getItem("wedding_music_time")
+) || 0;
+
+startMusic();
+
+}
+
+/* START MUSIC FUNCTION */
+
+function startMusic(){
+
+music.play().then(()=>{
+
+localStorage.setItem("wedding_music_playing","true");
+
+}).catch(()=>{
+
+console.log("Autoplay blocked");
+
+});
+
+}
+
+/* USER INTERACTION START */
+
+document.addEventListener("click",()=>{
+
+startMusic();
+
+},{once:true});
+
+document.addEventListener("touchstart",()=>{
+
+startMusic();
+
+},{once:true});
+
+/* SAVE CURRENT TIME */
+
+setInterval(()=>{
+
+localStorage.setItem(
+"wedding_music_time",
+music.currentTime
+);
+
+},1000);
+
+/* PAGE CHANGE CONTINUE */
+
+window.addEventListener("beforeunload",()=>{
+
+localStorage.setItem(
+"wedding_music_time",
+music.currentTime
+);
+
+});
+
+</script>
 
 <!-- INTRO -->
 
@@ -912,7 +1087,7 @@ W ❤️ R
 <p>بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيم</p>
 
 <h1>
-Wasim 
+Wasim
 <span class="kt">Weds</span>
 Rukhsar
 </h1>
@@ -924,13 +1099,12 @@ Together with the blessings of Allah,<br>
 we invite you to celebrate our wedding.
 </p>
 
-<div class="date">
-03 JUNE 2026
-</div>
 
 </div>
 
 </section>
+
+
 
 <!-- SCRATCH -->
 
@@ -1064,6 +1238,27 @@ Walima Reception
 </p>
 </div>
 
+<!-- FAMILY SECTION -->
+
+<section class="family-section">
+
+<div class="family-box">
+
+<h2>Our Family</h2>
+
+<p>
+Meet the beautiful family members,<br>
+parents, brothers & loved ones.
+</p>
+
+<a href="/family/index.html" class="family-btn">
+🤍 View Family Details
+</a>
+
+</div>
+
+</section>
+
 </section>
 
 <!-- VENUE -->
@@ -1090,6 +1285,8 @@ Open In Google Maps →
 </div>
 
 </section>
+
+
 
 </div>
 
@@ -1165,11 +1362,13 @@ let burstDone=false;
 
 /* TOUCH EVENTS */
 
-canvas.addEventListener("touchstart",()=>{
+canvas.addEventListener("touchstart",(e)=>{
 
 isDrawing=true;
 
-});
+e.preventDefault();
+
+},{passive:false});
 
 canvas.addEventListener("touchend",()=>{
 
@@ -1179,7 +1378,7 @@ checkScratch();
 
 });
 
-canvas.addEventListener("touchmove",draw);
+canvas.addEventListener("touchmove",draw,{passive:false});
 
 /* MOUSE EVENTS */
 
@@ -1204,6 +1403,8 @@ canvas.addEventListener("mousemove",drawMouse);
 function draw(e){
 
 if(!isDrawing) return;
+
+e.preventDefault();
 
 const rect=canvas.getBoundingClientRect();
 

@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wasim ❤️ Rukhsar | Family Details</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+
+<style>
+
+/* ========================================= */
+/* RESET */
+/* ========================================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#faf6ef;
+overflow-x:hidden;
+color:#222;
+}
+
+/* ========================================= */
+/* BACKGROUND */
+/* ========================================= */
+
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background:
+repeating-linear-gradient(
+90deg,
+rgba(255,255,255,.03),
+rgba(255,255,255,.03) 2px,
+transparent 2px,
+transparent 40px
+);
+pointer-events:none;
+z-index:0;
+}
+
+/* ========================================= */
+/* HERO */
+/* ========================================= */
+
+.hero{
+position:relative;
+min-height:100vh;
+background:
+linear-gradient(rgba(2,18,10,.92),rgba(2,18,10,.92)),
+url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1400&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:80px 20px;
+overflow:hidden;
+}
+
+/* FLOAT LIGHTS */
+
+.light{
+position:absolute;
+border-radius:50%;
+background:rgba(255,215,120,.15);
+filter:blur(20px);
+animation:float 6s ease-in-out infinite;
+}
+
+.light1{
+width:180px;
+height:180px;
+top:10%;
+left:-50px;
+}
+
+.light2{
+width:220px;
+height:220px;
+bottom:10%;
+right:-80px;
+animation-delay:2s;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* ========================================= */
+/* MAIN CARD */
+/* ========================================= */
+
+.main-card{
+position:relative;
+z-index:5;
+width:100%;
+max-width:420px;
+background:rgba(255,255,255,.95);
+backdrop-filter:blur(8px);
+border-radius:40px;
+padding:45px 28px;
+box-shadow:
+0 20px 60px rgba(0,0,0,.28);
+overflow:hidden;
+animation:fadeUp 1.4s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* GOLD TOP */
+
+.main-card::before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:8px;
+background:
+linear-gradient(
+90deg,
+#c8a74f,
+#f9e4a5,
+#c8a74f
+);
+}
+
+/* ========================================= */
+/* HEADER */
+/* ========================================= */
+
+.header{
+text-align:center;
+margin-bottom:45px;
+}
+
+.header small{
+letter-spacing:4px;
+font-size:12px;
+color:#9a8352;
+text-transform:uppercase;
+}
+
+.header h1{
+font-size:58px;
+font-family:'Cormorant Garamond',serif;
+line-height:1.1;
+margin-top:18px;
+color:#1f1f1f;
+font-weight:600;
+}
+
+/* HEART */
+
+.heart-wrap{
+display:flex;
+justify-content:center;
+align-items:center;
+margin:22px 0;
+}
+
+.heart{
+position:relative;
+width:85px;
+height:85px;
+transform:rotate(-45deg);
+background:#c8a74f;
+animation:heartbeat 1.6s infinite;
+box-shadow:
+0 0 30px rgba(200,167,79,.4);
+}
+
+.heart::before,
+.heart::after{
+content:'';
+position:absolute;
+width:85px;
+height:85px;
+background:#c8a74f;
+border-radius:50%;
+}
+
+.heart::before{
+top:-42px;
+left:0;
+}
+
+.heart::after{
+left:42px;
+top:0;
+}
+
+.heart-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%) rotate(45deg);
+z-index:5;
+font-size:18px;
+font-weight:600;
+color:white;
+letter-spacing:2px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+width:100%;
+height:100%;
+}
+
+@keyframes heartbeat{
+
+0%{
+transform:rotate(-45deg) scale(1);
+}
+
+25%{
+transform:rotate(-45deg) scale(1.08);
+}
+
+50%{
+transform:rotate(-45deg) scale(1);
+}
+
+75%{
+transform:rotate(-45deg) scale(1.1);
+}
+
+100%{
+transform:rotate(-45deg) scale(1);
+}
+
+}
+
+.header p{
+margin-top:20px;
+font-size:15px;
+line-height:1.9;
+color:#666;
+}
+
+/* ========================================= */
+/* FAMILY BOX */
+/* ========================================= */
+
+.family-box{
+background:#fffdf9;
+padding:28px 22px;
+border-radius:28px;
+margin-bottom:28px;
+border:1px solid rgba(200,167,79,.15);
+box-shadow:
+0 10px 25px rgba(0,0,0,.04);
+position:relative;
+overflow:hidden;
+transition:.4s;
+}
+
+.family-box:hover{
+transform:translateY(-6px);
+}
+
+/* SIDE GOLD */
+
+.family-box::before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:5px;
+height:100%;
+background:#c8a74f;
+}
+
+/* TITLE */
+
+.family-title{
+text-align:center;
+margin-bottom:28px;
+}
+
+.family-title h2{
+font-size:42px;
+font-family:'Cormorant Garamond',serif;
+color:#1f1f1f;
+margin-bottom:8px;
+}
+
+.family-title p{
+font-size:14px;
+color:#888;
+line-height:1.8;
+}
+
+/* DETAIL */
+
+.detail{
+margin-bottom:20px;
+padding-bottom:18px;
+border-bottom:1px dashed rgba(0,0,0,.08);
+}
+
+.detail:last-child{
+border:none;
+margin-bottom:0;
+padding-bottom:0;
+}
+
+.detail h3{
+font-size:24px;
+font-family:'Cormorant Garamond',serif;
+color:#c8a74f;
+margin-bottom:8px;
+}
+
+.detail p{
+font-size:15px;
+line-height:2;
+color:#555;
+}
+
+.detail strong{
+color:#222;
+font-weight:600;
+}
+
+/* ========================================= */
+/* DUA BOX */
+/* ========================================= */
+
+.dua-box{
+background:#082012;
+padding:35px 24px;
+border-radius:30px;
+text-align:center;
+color:white;
+margin-top:10px;
+box-shadow:
+0 15px 35px rgba(0,0,0,.15);
+position:relative;
+overflow:hidden;
+}
+
+.dua-box::before{
+content:'';
+position:absolute;
+width:280px;
+height:280px;
+background:rgba(255,255,255,.04);
+border-radius:50%;
+top:-160px;
+right:-120px;
+}
+
+.dua-box h2{
+font-size:38px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:15px;
+position:relative;
+z-index:2;
+}
+
+.dua-box p{
+font-size:15px;
+line-height:2;
+position:relative;
+z-index:2;
+color:#eee;
+}
+
+/* ========================================= */
+/* FOOTER */
+/* ========================================= */
+
+.footer{
+text-align:center;
+padding:40px 20px 60px;
+}
+
+.footer h3{
+font-size:36px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:10px;
+color:#1f1f1f;
+}
+
+.footer p{
+font-size:14px;
+color:#777;
+line-height:1.9;
+}
+
+/* ========================================= */
+/* MOBILE */
+/* ========================================= */
+
+@media(max-width:500px){
+
+.main-card{
+padding:38px 22px;
+border-radius:35px;
+}
+
+.header h1{
+font-size:46px;
+}
+
+.family-title h2{
+font-size:36px;
+}
+
+.detail h3{
+font-size:22px;
+}
+
+.dua-box h2{
+font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ========================================= -->
+<!-- HERO -->
+<!-- ========================================= -->
+
+<section class="hero">
+
+<div class="light light1"></div>
+<div class="light light2"></div>
+
+<div class="main-card">
+
+<!-- HEADER -->
+
+<div class="header">
+
+<small>Wedding Family Details</small>
+
+<h1>
+Wasim
+</h1>
+
+<div class="heart-wrap">
+
+<div class="heart">
+<div class="heart-text">Weds</div>
+</div>
+
+</div>
+
+<h1>
+Rukhsar
+</h1>
+
+<p>
+
+With the blessings of Allah and the love of both families,
+we joyfully invite you to celebrate this beautiful union.
+
+</p>
+
+</div>
+
+<!-- ========================================= -->
+<!-- GROOM SIDE -->
+<!-- ========================================= -->
+
+<div class="family-box">
+
+<div class="family-title">
+
+<h2>Groom's Family</h2>
+
+<p>
+Introducing the beloved family of Wasim Ansari
+</p>
+
+</div>
+
+<div class="detail">
+
+<h3>Parents</h3>
+
+<p>
+
+<strong>Father:</strong> Md Moin<br>
+
+<strong>Mother:</strong> Hajmat Khatun
+
+</p>
+
+</div>
+
+<div class="detail">
+
+<h3>Siblings</h3>
+
+<p>
+
+<strong>Brother:</strong> Md Mosim Ansari
+
+<br><br>
+
+<strong>Sisters:</strong><br>
+
+Salama Parveen<br>
+Shamma Parveen
+
+</p>
+
+</div>
+
+<div class="detail">
+
+<h3>Family Members</h3>
+
+<p>
+
+<strong>Bhabhi:</strong> Mariyam Zamila
+
+<br><br>
+
+<strong>Bhatija:</strong><br>
+
+Mahir Ansari<br>
+Mizan Ansari
+
+</p>
+
+</div>
+
+<div class="detail">
+
+<h3>Beloved Children</h3>
+
+<p>
+
+Zoya • Zafiya • Riyan<br>
+Ali Fazal • Samayra
+
+</p>
+
+</div>
+
+<div class="detail">
+
+<h3>Respected Uncles</h3>
+
+<p>
+
+Minhaz Ansari<br>
+Muslim Ansari<br>
+Ayub Ansari
+
+</p>
+
+</div>
+
+<div class="detail">
+
+<h3>Address</h3>
+
+<p>
+
+Kharoundha,<br>
+
+PO: Karni,<br>
+
+PS: Itkhori,<br>
+
+Dist: Chatra,<br>
+
+Jharkhand - 825408
+
+</p>
+
+</div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- BRIDE SIDE -->
+<!-- ========================================= -->
+
+<div class="family-box">
+
+<div class="family-title">
+
+<h2>Bride's Family</h2>
+
+<p>
+Introducing the graceful family of Rukhsar Parween
+</p>
+
+</div>
+
+<div class="detail">
+
+<h3>Father</h3>
+
+<p>
+
+Md Shahid
+
+</p>
+
+</div>
+
+<div class="detail">
+
+<h3>Address</h3>
+
+<p>
+
+Arabhsahi,<br>
+
+PO: Danto Kurd,<br>
+
+PS: Katkamsandi,<br>
+
+Dist: Hazaribagh,<br>
+
+Jharkhand
+
+</p>
+
+</div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- DUA -->
+<!-- ========================================= -->
+
+<div class="dua-box">
+
+<h2>
+Duas & Blessings
+</h2>
+
+<p>
+
+May Allah bless this beautiful union with endless happiness,
+love, barakah and togetherness forever.
+
+<br><br>
+
+Your presence and duas will make our celebration complete.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- FOOTER -->
+<!-- ========================================= -->
+
+<div class="footer">
+
+<h3>
+Wasim ❤️ Rukhsar
+</h3>
+
+<p>
+A new journey begins with love, family and blessings.
+</p>
+
+</div>
+
+<!-- ========================================= -->
+<!-- AUDIO -->
+<!-- ========================================= -->
+
+<audio id="music" autoplay loop playsinline>
+<source src="vb.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+/* ========================================= */
+/* AUTO MUSIC FIX */
+/* ========================================= */
+
+const music = document.getElementById("music");
+
+music.volume = 1;
+music.muted = false;
+
+function startMusic(){
+
+const playPromise = music.play();
+
+if(playPromise !== undefined){
+
+playPromise
+.then(()=>{
+
+console.log("Music Started");
+
+})
+.catch(()=>{
+
+console.log("Autoplay blocked");
+
+});
+
+}
+
+}
+
+/* AUTO START */
+
+window.addEventListener("load",startMusic);
+
+/* MOBILE TOUCH START */
+
+document.addEventListener("click",()=>{
+
+music.play();
+
+},{once:true});
+
+document.addEventListener("touchstart",()=>{
+
+music.play();
+
+},{once:true});
+
+/* ========================================= */
+/* FLOAT EFFECT */
+/* ========================================= */
+
+const boxes = document.querySelectorAll('.family-box');
+
+window.addEventListener('scroll',()=>{
+
+boxes.forEach((box)=>{
+
+const top = box.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 100){
+
+box.style.opacity="1";
+box.style.transform="translateY(0px)";
+
+}
+
+});
+
+});
+
+/* ========================================= */
+/* SPARKLE EFFECT */
+/* ========================================= */
+
+setInterval(()=>{
+
+const sparkle=document.createElement('div');
+
+sparkle.style.position='fixed';
+sparkle.style.width='6px';
+sparkle.style.height='6px';
+sparkle.style.borderRadius='50%';
+sparkle.style.background='#c8a74f';
+sparkle.style.left=Math.random()*100+'vw';
+sparkle.style.top='-10px';
+sparkle.style.zIndex='999';
+sparkle.style.boxShadow='0 0 15px #c8a74f';
+sparkle.style.pointerEvents='none';
+sparkle.style.animation='sparkleFall 5s linear forwards';
+
+document.body.appendChild(sparkle);
+
+setTimeout(()=>{
+sparkle.remove();
+},5000);
+
+},300);
+
+</script>
+
+<style>
+
+@keyframes sparkleFall{
+
+0%{
+transform:translateY(0px);
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+
+}
+
+</style>
+
+</body>
+
+</html>
