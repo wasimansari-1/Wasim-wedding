@@ -1,0 +1,1372 @@
+<!-- =============================================== -->
+<!-- PREMIUM MUSLIM WEDDING INVITATION -->
+<!-- WASIM ❤️ RUKHSAR -->
+<!-- FULL MOBILE PREMIUM VERSION -->
+<!-- =============================================== -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wasim ❤️ Rukhsar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f5ef;
+overflow-x:hidden;
+font-family:'Poppins',sans-serif;
+color:#222;
+}
+
+/* ================================= */
+/* MUSIC */
+/* ================================= */
+
+audio{
+display:none;
+}
+
+/* ================================= */
+/* INTRO */
+/* ================================= */
+
+#intro{
+position:fixed;
+width:100%;
+height:100vh;
+background:#04150d;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+z-index:999999;
+}
+
+.bg-lines{
+position:absolute;
+width:100%;
+height:100%;
+background:
+repeating-linear-gradient(
+90deg,
+rgba(255,255,255,.03),
+rgba(255,255,255,.03) 2px,
+transparent 2px,
+transparent 38px
+);
+animation:bgmove 10s linear infinite;
+}
+
+@keyframes bgmove{
+from{
+transform:translateX(0);
+}
+to{
+transform:translateX(-120px);
+}
+}
+
+.tap-circle{
+width:130px;
+height:130px;
+border-radius:50%;
+background:#fff7db;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:34px;
+font-family:'Cormorant Garamond',serif;
+color:#c8a74f;
+position:relative;
+cursor:pointer;
+z-index:10;
+animation:pulse 2s infinite;
+box-shadow:0 0 35px rgba(255,255,255,.15);
+}
+
+.tap-circle::before{
+content:'';
+position:absolute;
+width:180px;
+height:180px;
+border:1px solid rgba(255,255,255,.12);
+border-radius:50%;
+animation:ring 2s infinite;
+}
+
+.tap-circle::after{
+content:'';
+position:absolute;
+width:240px;
+height:240px;
+border:1px solid rgba(255,255,255,.07);
+border-radius:50%;
+animation:ring 3s infinite;
+}
+
+@keyframes pulse{
+0%,100%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.06);
+}
+}
+
+@keyframes ring{
+0%{
+transform:scale(.8);
+opacity:1;
+}
+100%{
+transform:scale(1.3);
+opacity:0;
+}
+}
+
+/* ================================= */
+/* MAIN */
+/* ================================= */
+
+#main{
+display:none;
+}
+
+/* ================================= */
+/* HERO */
+/* ================================= */
+
+.hero{
+min-height:100vh;
+background:#062013;
+position:relative;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px 0;
+}
+
+/* BACKGROUND LINES */
+
+.hero::before{
+content:'';
+position:absolute;
+width:100%;
+height:100%;
+background:
+repeating-linear-gradient(
+90deg,
+rgba(255,255,255,.03),
+rgba(255,255,255,.03) 2px,
+transparent 2px,
+transparent 38px
+);
+z-index:1;
+}
+
+/* FLOATING LIGHTS */
+
+.hero::after{
+content:'';
+position:absolute;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(255,255,255,.06),transparent 20%),
+radial-gradient(circle at 80% 40%,rgba(255,255,255,.05),transparent 20%),
+radial-gradient(circle at 50% 80%,rgba(255,255,255,.04),transparent 20%);
+animation:glow 6s ease infinite alternate;
+}
+
+@keyframes glow{
+from{
+opacity:.4;
+}
+to{
+opacity:1;
+}
+}
+
+/* CURTAINS */
+
+.top-curtain{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:120px;
+background:#03130b;
+border-bottom-left-radius:45px;
+border-bottom-right-radius:45px;
+z-index:5;
+box-shadow:0 8px 20px rgba(0,0,0,.4);
+}
+
+.left-curtain,
+.right-curtain{
+position:absolute;
+top:70px;
+width:42%;
+height:85%;
+background:#03130b;
+z-index:4;
+overflow:hidden;
+}
+
+.left-curtain{
+left:0;
+border-top-right-radius:120px;
+border-bottom-right-radius:140px;
+animation:leftCurtain 1.5s ease;
+}
+
+.right-curtain{
+right:0;
+border-top-left-radius:120px;
+border-bottom-left-radius:140px;
+animation:rightCurtain 1.5s ease;
+}
+
+.left-curtain::before,
+.right-curtain::before{
+content:'';
+position:absolute;
+width:100%;
+height:100%;
+background:
+repeating-linear-gradient(
+90deg,
+rgba(255,255,255,.03),
+rgba(255,255,255,.03) 8px,
+transparent 8px,
+transparent 24px
+);
+opacity:.5;
+}
+
+@keyframes leftCurtain{
+from{
+transform:translateX(-100%);
+}
+to{
+transform:translateX(0);
+}
+}
+
+@keyframes rightCurtain{
+from{
+transform:translateX(100%);
+}
+to{
+transform:translateX(0);
+}
+}
+
+.left-rope,
+.right-rope{
+position:absolute;
+width:5px;
+height:120px;
+background:gold;
+bottom:120px;
+z-index:10;
+box-shadow:0 0 15px gold;
+}
+
+.left-rope{
+right:35px;
+}
+
+.right-rope{
+left:35px;
+}
+
+/* HERO CARD */
+
+.hero-content{
+position:relative;
+z-index:20;
+width:90%;
+max-width:310px;
+background:#fdfaf3;
+padding:90px 22px;
+text-align:center;
+border-radius:0 0 90px 90px;
+box-shadow:0 10px 40px rgba(0,0,0,.2);
+overflow:hidden;
+animation:fadeUp 1.5s ease;
+}
+
+.hero-content::before{
+content:'';
+position:absolute;
+top:-50%;
+left:-50%;
+width:200%;
+height:200%;
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,.4),
+transparent
+);
+transform:rotate(20deg);
+animation:shine 7s linear infinite;
+}
+
+@keyframes shine{
+0%{
+transform:translateX(-100%) rotate(20deg);
+}
+100%{
+transform:translateX(100%) rotate(20deg);
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(60px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.hero-content h1{
+font-size:50px;
+line-height:1.2;
+font-family:'Cormorant Garamond',serif;
+font-weight:600;
+color:#222;
+position:relative;
+z-index:3;
+}
+
+.hero-content h1 span{
+color:#c8a74f;
+}
+
+.hero-content p{
+font-size:14px;
+line-height:1.9;
+color:#666;
+margin-top:18px;
+position:relative;
+z-index:3;
+}
+
+.hero-line{
+width:120px;
+height:2px;
+background:#c8a74f;
+margin:22px auto;
+position:relative;
+z-index:3;
+}
+
+.date{
+margin-top:30px;
+font-size:20px;
+letter-spacing:4px;
+color:#444;
+position:relative;
+z-index:3;
+}
+
+/* ================================= */
+/* SCRATCH */
+/* ================================= */
+
+.scratch-section{
+padding:80px 20px;
+background:#faf6ef;
+position:relative;
+overflow:hidden;
+}
+
+.scratch-card{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+text-align:center;
+position:relative;
+z-index:2;
+}
+
+.scratch-card h2{
+font-size:52px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:10px;
+}
+
+.scratch-card p{
+color:#666;
+margin-bottom:25px;
+}
+
+.scratch-area{
+position:relative;
+width:100%;
+max-width:320px;
+height:100px;
+margin:auto;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.reveal-date{
+position:absolute;
+width:100%;
+height:100%;
+background:#f3ecdf;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:38px;
+font-family:'Cormorant Garamond',serif;
+z-index:1;
+}
+
+canvas{
+position:absolute;
+top:0;
+left:0;
+z-index:2;
+width:100%;
+height:100%;
+cursor:pointer;
+}
+
+/* ================================= */
+/* COUNTDOWN */
+/* ================================= */
+
+.count-section{
+padding:90px 20px;
+background:
+linear-gradient(rgba(3,28,17,.88),rgba(3,28,17,.88)),
+url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+.count-section::before{
+content:'';
+position:absolute;
+inset:0;
+backdrop-filter:blur(1px);
+}
+
+.count-section h2{
+font-size:58px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:45px;
+position:relative;
+z-index:2;
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:14px;
+flex-wrap:nowrap;
+position:relative;
+z-index:2;
+}
+
+.time{
+width:75px;
+min-width:75px;
+background:rgba(255,255,255,.08);
+padding:18px 10px;
+border-radius:18px;
+backdrop-filter:blur(5px);
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.time h1{
+font-size:48px;
+font-family:'Cormorant Garamond',serif;
+line-height:1;
+}
+
+.time p{
+font-size:10px;
+letter-spacing:2px;
+margin-top:12px;
+white-space:nowrap;
+}
+
+/* ================================= */
+/* INVITATION */
+/* ================================= */
+
+.invite{
+padding:80px 20px;
+background:white;
+}
+
+.invite-box{
+border:2px solid #d8b8b8;
+border-radius:35px;
+padding:55px 28px;
+text-align:center;
+position:relative;
+background:#fffdfb;
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+overflow:hidden;
+}
+
+.invite-box::before{
+content:'';
+position:absolute;
+inset:14px;
+border:1px solid #ebdcdc;
+border-radius:28px;
+}
+
+.invite-box::after{
+content:'🤍';
+position:absolute;
+font-size:180px;
+opacity:.03;
+bottom:-20px;
+right:-20px;
+}
+
+.urdu{
+font-family:'Noto Nastaliq Urdu',serif;
+font-size:22px;
+margin-bottom:22px;
+position:relative;
+z-index:2;
+}
+
+.invite-box h2{
+font-size:44px;
+font-family:'Cormorant Garamond',serif;
+line-height:1.3;
+margin-bottom:25px;
+position:relative;
+z-index:2;
+}
+
+.invite-box p{
+font-size:17px;
+line-height:2;
+color:#555;
+position:relative;
+z-index:2;
+}
+
+.bless{
+margin-top:35px;
+font-size:13px;
+color:#999;
+position:relative;
+z-index:2;
+}
+
+/* ================================= */
+/* EVENTS */
+/* ================================= */
+
+.events{
+padding:80px 20px;
+background:#faf6ef;
+}
+
+.events h2{
+text-align:center;
+font-size:52px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:45px;
+}
+
+.event-card{
+background:white;
+padding:32px;
+border-radius:28px;
+margin-bottom:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.06);
+transition:.4s;
+position:relative;
+overflow:hidden;
+}
+
+.event-card::before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:5px;
+background:linear-gradient(to right,#c8a74f,#f3e1a4,#c8a74f);
+}
+
+.event-card:hover{
+transform:translateY(-8px);
+}
+
+.event-card h3{
+font-size:42px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:15px;
+color:#c8a74f;
+}
+
+.event-card p{
+line-height:2;
+color:#666;
+}
+
+/* ================================= */
+/* VENUE */
+/* ================================= */
+
+.venue{
+padding:80px 20px;
+background:white;
+text-align:center;
+}
+
+.venue h2{
+font-size:56px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:25px;
+}
+
+.venue-card{
+background:#faf6ef;
+padding:40px 25px;
+border-radius:30px;
+box-shadow:0 10px 25px rgba(0,0,0,.06);
+position:relative;
+overflow:hidden;
+}
+
+.venue-card::before{
+content:'📍';
+position:absolute;
+font-size:120px;
+opacity:.04;
+top:10px;
+right:10px;
+}
+
+.venue p{
+line-height:2;
+color:#666;
+font-size:16px;
+position:relative;
+z-index:2;
+}
+
+.map-btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 42px;
+background:#082012;
+color:white;
+text-decoration:none;
+border-radius:40px;
+transition:.4s;
+position:relative;
+overflow:hidden;
+}
+
+.map-btn::before{
+content:'';
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:rgba(255,255,255,.2);
+transition:.6s;
+}
+
+.map-btn:hover::before{
+left:100%;
+}
+
+.map-btn:hover{
+transform:scale(1.05);
+}
+
+/* ================================= */
+/* FLOWER RAIN */
+/* ================================= */
+
+.rain{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+overflow:hidden;
+z-index:9999;
+display:block;
+}
+
+.flower{
+position:absolute;
+font-size:24px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10vh) rotate(0deg);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+}
+
+/* ================================= */
+/* MOBILE */
+/* ================================= */
+
+@media(max-width:500px){
+
+.hero-content{
+max-width:270px;
+padding:80px 22px;
+}
+
+.hero-content h1{
+font-size:42px;
+}
+
+.date{
+font-size:18px;
+letter-spacing:3px;
+}
+
+.left-curtain,
+.right-curtain{
+width:43%;
+}
+
+.count-section h2{
+font-size:46px;
+}
+
+.events h2{
+font-size:46px;
+}
+
+.invite-box h2{
+font-size:36px;
+}
+
+.time h1{
+font-size:40px;
+}
+
+.time{
+width:70px;
+min-width:70px;
+padding:15px 8px;
+}
+
+}
+.kt{
+  display: block;
+}
+.kt{
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  height: 78px;
+  margin: 0 10px;
+  
+  font-family: "Poppins", cursive;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff7f7;
+  letter-spacing: 1px;
+  text-shadow: 0 1px 2px rgba(0,0,0,.35);
+
+  background: linear-gradient(
+    145deg,
+    #ff4d5a 0%,
+    #e0001b 45%,
+    #b80016 100%
+  );
+
+  /* Heart Shape */
+  clip-path: path("M 44 74 C 15 55 0 38 0 20 C 0 5 12 -2 24 2 C 34 5 40 14 44 19 C 48 14 54 5 64 2 C 76 -2 88 5 88 20 C 88 38 73 55 44 74 Z");
+
+  /* Realistic Effect */
+  box-shadow:
+    inset 0 3px 8px rgba(255,255,255,.35),
+    inset 0 -8px 12px rgba(0,0,0,.22),
+    0 6px 12px rgba(170,0,20,.28);
+
+  animation: heartbeat 2.8s infinite ease-in-out;
+}
+
+.kt::before{
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 16px;
+  width: 42px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.28);
+  filter: blur(2px);
+  transform: rotate(-12deg);
+}
+
+@keyframes heartbeat{
+  0%,100%{
+    transform: scale(1);
+  }
+  50%{
+    transform: scale(1.06);
+  }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="music" loop>
+<source src="vb.mp3" type="audio/mpeg">
+</audio>
+
+<!-- INTRO -->
+
+<div id="intro">
+
+<div class="bg-lines"></div>
+
+<div class="tap-circle" onclick="openInvite()">
+W ❤️ R
+</div>
+
+</div>
+
+<!-- FLOWER RAIN -->
+
+<div class="rain" id="rain"></div>
+
+<!-- MAIN -->
+
+<div id="main">
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="top-curtain"></div>
+
+<div class="left-curtain">
+<div class="left-rope"></div>
+</div>
+
+<div class="right-curtain">
+<div class="right-rope"></div>
+</div>
+
+<div class="hero-content">
+
+<p>بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيم</p>
+
+<h1>
+Wasim 
+<span class="kt">Weds</span>
+Rukhsar
+</h1>
+
+<div class="hero-line"></div>
+
+<p>
+Together with the blessings of Allah,<br>
+we invite you to celebrate our wedding.
+</p>
+
+<div class="date">
+03 JUNE 2026
+</div>
+
+</div>
+
+</section>
+
+<!-- SCRATCH -->
+
+<section class="scratch-section">
+
+<div class="scratch-card">
+
+<h2>Reveal</h2>
+
+<p>Scratch to discover the date</p>
+
+<div class="scratch-area">
+
+<div class="reveal-date">
+03 June 2026
+</div>
+
+<canvas id="scratch" width="320" height="100"></canvas>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COUNTDOWN -->
+
+<section class="count-section">
+
+<h2>Countdown</h2>
+
+<div class="countdown">
+
+<div class="time">
+<h1 id="days">00</h1>
+<p>DAYS</p>
+</div>
+
+<div class="time">
+<h1 id="hours">00</h1>
+<p>HOURS</p>
+</div>
+
+<div class="time">
+<h1 id="minutes">00</h1>
+<p>MINUTES</p>
+</div>
+
+<div class="time">
+<h1 id="seconds">00</h1>
+<p>SECONDS</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- INVITATION -->
+
+<section class="invite">
+
+<div class="invite-box">
+
+<div class="urdu">
+بسم الله الرحمن الرحيم
+</div>
+
+<h2>
+In the name of Allah, the Most Gracious<br>
+the Most Merciful
+</h2>
+
+<p>
+
+We cordially invite you to the wedding of
+
+<br><br>
+
+<b>Wasim Ansari & Rukhsar Parween</b>
+
+<br><br>
+
+Your presence is our greatest gift.<br>
+Please keep us in your Duas & Blessings.
+
+</p>
+
+<div class="bless">
+DUAS & BLESSINGS
+</div>
+
+</div>
+
+</section>
+
+<!-- EVENTS -->
+
+<section class="events">
+
+<h2>Wedding Events</h2>
+
+<div class="event-card">
+<h3>Haldi</h3>
+<p>
+🌼 1 June 2026<br>
+Haldi Ceremony Celebration
+</p>
+</div>
+
+<div class="event-card">
+<h3>Mehndi</h3>
+<p>
+💚 2 June 2026<br>
+Mehndi Night Celebration
+</p>
+</div>
+
+<div class="event-card">
+<h3>Barat</h3>
+<p>
+✨ 3 June 2026<br>
+Nikah & Barat Ceremony
+</p>
+</div>
+
+<div class="event-card">
+<h3>Walima</h3>
+<p>
+🤍 4 June 2026<br>
+Walima Reception
+</p>
+</div>
+
+</section>
+
+<!-- VENUE -->
+
+<section class="venue">
+
+<h2>Venue</h2>
+
+<div class="venue-card">
+
+<p>
+
+Kharounda,<br>
+PO: Karni,<br>
+PS: Itkhori,<br>
+Dist: Chatra (Jharkhand)
+
+</p>
+
+<a href="https://maps.app.goo.gl/DsFnNGms2pookoVUA?g_st=ac" class="map-btn">
+Open In Google Maps →
+</a>
+
+</div>
+
+</section>
+
+</div>
+
+<script>
+
+/* ================================= */
+/* OPEN INVITE */
+/* ================================= */
+
+function openInvite(){
+
+document.getElementById("intro").style.display="none";
+
+document.getElementById("main").style.display="block";
+
+const music=document.getElementById("music");
+
+music.volume=1;
+
+music.play().catch(()=>{});
+
+startSoftRain();
+
+}
+
+/* ================================= */
+/* COUNTDOWN */
+/* ================================= */
+
+const targetDate = new Date("June 3, 2026 00:00:00").getTime();
+
+setInterval(()=>{
+
+const now = new Date().getTime();
+
+const distance = targetDate - now;
+
+document.getElementById("days").innerHTML =
+Math.floor(distance / (1000*60*60*24));
+
+document.getElementById("hours").innerHTML =
+Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+document.getElementById("minutes").innerHTML =
+Math.floor((distance%(1000*60*60))/(1000*60));
+
+document.getElementById("seconds").innerHTML =
+Math.floor((distance%(1000*60))/1000);
+
+},1000);
+
+/* ================================= */
+/* SCRATCH */
+/* ================================= */
+
+const canvas=document.getElementById("scratch");
+
+const ctx=canvas.getContext("2d");
+
+ctx.fillStyle="#0c2416";
+
+ctx.fillRect(0,0,320,100);
+
+ctx.fillStyle="white";
+
+ctx.font="22px Poppins";
+
+ctx.fillText("Scratch Here ✨",60,58);
+
+let isDrawing=false;
+
+let burstDone=false;
+
+/* TOUCH EVENTS */
+
+canvas.addEventListener("touchstart",()=>{
+
+isDrawing=true;
+
+});
+
+canvas.addEventListener("touchend",()=>{
+
+isDrawing=false;
+
+checkScratch();
+
+});
+
+canvas.addEventListener("touchmove",draw);
+
+/* MOUSE EVENTS */
+
+canvas.addEventListener("mousedown",()=>{
+
+isDrawing=true;
+
+});
+
+canvas.addEventListener("mouseup",()=>{
+
+isDrawing=false;
+
+checkScratch();
+
+});
+
+canvas.addEventListener("mousemove",drawMouse);
+
+/* SCRATCH DRAW */
+
+function draw(e){
+
+if(!isDrawing) return;
+
+const rect=canvas.getBoundingClientRect();
+
+const x=e.touches[0].clientX-rect.left;
+
+const y=e.touches[0].clientY-rect.top;
+
+ctx.globalCompositeOperation='destination-out';
+
+ctx.beginPath();
+
+ctx.arc(x,y,16,0,Math.PI*2,false);
+
+ctx.fill();
+
+}
+
+/* MOUSE SCRATCH */
+
+function drawMouse(e){
+
+if(!isDrawing) return;
+
+const rect=canvas.getBoundingClientRect();
+
+const x=e.clientX-rect.left;
+
+const y=e.clientY-rect.top;
+
+ctx.globalCompositeOperation='destination-out';
+
+ctx.beginPath();
+
+ctx.arc(x,y,16,0,Math.PI*2,false);
+
+ctx.fill();
+
+}
+
+/* ================================= */
+/* CHECK SCRATCH */
+/* ================================= */
+
+function checkScratch(){
+
+const pixels=ctx.getImageData(0,0,320,100).data;
+
+let transparent=0;
+
+for(let i=3;i<pixels.length;i+=4){
+
+if(pixels[i]===0){
+
+transparent++;
+
+}
+
+}
+
+const percent=(transparent/(320*100))*100;
+
+if(percent>45 && !burstDone){
+
+burstDone=true;
+
+bigWeddingRain();
+
+}
+
+}
+
+/* ================================= */
+/* BIG WEDDING FLOWERS */
+/* ================================= */
+
+function bigWeddingRain(){
+
+const rain=document.getElementById("rain");
+
+for(let i=0;i<350;i++){
+
+let flower=document.createElement("div");
+
+flower.classList.add("flower");
+
+flower.innerHTML=[
+"🌸",
+"✨",
+"💮",
+"🤍",
+"🌹",
+"💐",
+"🕊️",
+"🌺"
+][Math.floor(Math.random()*8)];
+
+flower.style.left=Math.random()*100+"%";
+
+flower.style.top="-40px";
+
+flower.style.animationDuration=(Math.random()*3+2)+"s";
+
+flower.style.fontSize=(Math.random()*30+18)+"px";
+
+flower.style.opacity=.95;
+
+rain.appendChild(flower);
+
+setTimeout(()=>{
+
+flower.remove();
+
+},7000);
+
+}
+
+}
+
+/* ================================= */
+/* CONTINUOUS PREMIUM FLOWERS */
+/* ================================= */
+
+function startSoftRain(){
+
+const rain=document.getElementById("rain");
+
+setInterval(()=>{
+
+let flower=document.createElement("div");
+
+flower.classList.add("flower");
+
+flower.innerHTML=[
+"🌸",
+"✨",
+"🤍",
+"💮"
+][Math.floor(Math.random()*4)];
+
+flower.style.left=Math.random()*100+"%";
+
+flower.style.top="-30px";
+
+flower.style.animationDuration=(Math.random()*8+10)+"s";
+
+flower.style.fontSize=(Math.random()*10+12)+"px";
+
+flower.style.opacity=.50;
+
+rain.appendChild(flower);
+
+setTimeout(()=>{
+
+flower.remove();
+
+},20000);
+
+},400);
+
+}
+
+</script>
+
+</body>
+
+</html>
