@@ -961,92 +961,9 @@ transform:scale(1.06);
 
 <body>
 
-<!-- ========================================= -->
-<!-- GLOBAL MUSIC PLAYER -->
-<!-- SAB PAGE ME SAME AUDIO CHALEGA -->
-<!-- ========================================= -->
-
-<audio id="globalMusic" loop playsinline>
-<source src="/vb.mp3" type="audio/mpeg">
+<audio id="music" loop>
+<source src="vb.mp3" type="audio/mpeg">
 </audio>
-
-<script>
-
-/* ========================================= */
-/* GLOBAL MUSIC SYSTEM */
-/* ========================================= */
-
-const music = document.getElementById("globalMusic");
-
-/* VOLUME */
-
-music.volume = 1;
-
-/* CHECK IF MUSIC ALREADY STARTED */
-
-if(localStorage.getItem("wedding_music_playing") === "true"){
-
-music.currentTime = parseFloat(
-localStorage.getItem("wedding_music_time")
-) || 0;
-
-startMusic();
-
-}
-
-/* START MUSIC FUNCTION */
-
-function startMusic(){
-
-music.play().then(()=>{
-
-localStorage.setItem("wedding_music_playing","true");
-
-}).catch(()=>{
-
-console.log("Autoplay blocked");
-
-});
-
-}
-
-/* USER INTERACTION START */
-
-document.addEventListener("click",()=>{
-
-startMusic();
-
-},{once:true});
-
-document.addEventListener("touchstart",()=>{
-
-startMusic();
-
-},{once:true});
-
-/* SAVE CURRENT TIME */
-
-setInterval(()=>{
-
-localStorage.setItem(
-"wedding_music_time",
-music.currentTime
-);
-
-},1000);
-
-/* PAGE CHANGE CONTINUE */
-
-window.addEventListener("beforeunload",()=>{
-
-localStorage.setItem(
-"wedding_music_time",
-music.currentTime
-);
-
-});
-
-</script>
 
 <!-- INTRO -->
 
